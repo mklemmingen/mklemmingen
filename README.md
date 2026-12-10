@@ -1,3 +1,6 @@
+
+It is above all by the imagination that we achieve perception, and compassion, and hope. (Ursula K. Le Guin)
+
 <p align="center">
 <a href="https://github.com/mklemmingen/react-pixel-cats-and-birds"><picture><source media="(prefers-color-scheme: light)" srcset="showcase/cats-and-birds-banner-light.gif"><img src="showcase/cats-and-birds-banner-dark.gif" alt="Pixel-art cats and birds walking, flying and resting across the page" width="100%"></picture></a>
 <a href="https://github.com/mklemmingen/boomchess3D"><img src="showcase/boomchess3d-gameplay.gif" alt="Boom Chess 3D gameplay" height="90"></a>
